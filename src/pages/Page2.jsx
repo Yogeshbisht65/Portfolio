@@ -1,7 +1,6 @@
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/all'
-import React, { useEffect } from 'react'
 
 
 const Page2 = () => {
@@ -89,7 +88,7 @@ const Page2 = () => {
                         <path fill="#060606" d="M705.812 5.987c0-.545.441-.987.987-.987h70.082c.545 0 .987.442.987.987V76.07a.987.987 0 0 1-.987.987h-70.082a.987.987 0 0 1-.987-.987V5.987Zm36.028 9.826c-13.929 0-25.22 11.292-25.22 25.22 0 13.929 11.291 25.22 25.22 25.22 13.928 0 25.22-11.291 25.22-25.22 0-13.928-11.292-25.22-25.22-25.22Z" clipRule="evenodd" fillRule="evenodd"></path>
                     </g>
                 </g>
-                <defs fill="none">
+                <defs>
                     <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="89.701" width="64.799" y="0" x="490.013" id="b3e3b32c-99fe-4d7b-a6f9-ff5000655d82_comp-lmyox36t2">
                         <feFlood result="BackgroundImageFix" floodOpacity="0"></feFlood>
                         <feColorMatrix result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" in="SourceAlpha"></feColorMatrix>
@@ -100,7 +99,7 @@ const Page2 = () => {
                         <feBlend result="effect1_dropShadow_206_3" in2="BackgroundImageFix"></feBlend>
                         <feBlend result="shape" in2="effect1_dropShadow_206_3" in="SourceGraphic"></feBlend>
                     </filter>
-                    <filter colorInterpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="61.944" width="299.528" y="14" x="1736.81" id="2e56b794-19a3-494a-9caf-005465178713_comp-lmyox36t2">
+                    <filter colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse" height="61.944" width="299.528" y="14" x="1736.81" id="2e56b794-19a3-494a-9caf-005465178713_comp-lmyox36t2">
                         <feFlood result="BackgroundImageFix" floodOpacity="0"></feFlood>
                         <feColorMatrix result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" in="SourceAlpha"></feColorMatrix>
                         <feOffset dy="4"></feOffset>

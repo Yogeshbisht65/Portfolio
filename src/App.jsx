@@ -1,4 +1,3 @@
-import React from 'react'
 import Page1 from './pages/Page1'
 import Header from './Components/Header'
 import Page2 from './pages/Page2'

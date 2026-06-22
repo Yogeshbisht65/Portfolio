@@ -1,10 +1,10 @@
-import React from 'react'
+import background from '../assets/background.webp'
 
 const Page7 = () => {
   return (
     <div className='h-screen relative p-5 bg-white'>
     <div className='h-full w-full overflow-hidden bg-black rounded-[40px]'>
-        <img className='h-full w-full object-cover' src="src/assets/background.webp"></img>
+        <img className='h-full w-full object-cover' src={background}></img>
         <h1 className='absolute font-[anzo5] text-[20vw] top-0 left-[120px] mb-5'>GOT <span id='alt-text' className='font-[anzo5]'>AN</span></h1>
         <h1 className='absolute font-[anzo5] text-[20vw] top-[30%] left-[120px] mt-5'>IDEA</h1>
         <h3 id='alt-text' className='absolute text-2xl font-[anzo3] top-[420px] right-[470px]'>WORLD SERVICE</h3> 

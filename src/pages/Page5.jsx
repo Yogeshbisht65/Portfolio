@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react'
+import video2 from '../assets/video2.mp4'
 
 
 const Page5 = () => {
@@ -28,7 +28,7 @@ return (
     </div>
     <div className='h-screen relative p-10 bg-white'>
        <div className='h-full w-full overflow-hidden bg-black rounded-[40px]'>
-        <video autoPlay muted loop className='h-full w-full object-cover' src="src/assets/video2.mp4"></video>
+        <video autoPlay muted loop className='h-full w-full object-cover' src={video2}></video>
         <h1 className='absolute font-[anzo5] text-[30vw] -bottom-10 left-20'>ABOUT</h1>
         </div>
     </div>

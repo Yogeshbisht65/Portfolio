@@ -1,10 +1,10 @@
-import React from 'react'
+import video3 from '../assets/video3.mp4'
 
 const Page4 = () => {
   return (
     <div className='h-screen relative p-5 bg-white'>
         <div className='h-full w-full overflow-hidden bg-black rounded-[40px]'>
-            <video autoPlay muted loop className='h-full w-full object-cover' src="src\assets\video3.mp4"></video>
+            <video autoPlay muted loop className='h-full w-full object-cover' src={video3}></video>
             <h1 id='alt-text' className='absolute font-[anzo5] text-[20vw] top-0 left-[100px] mb-5'>WHAT</h1>
             <h1 className='absolute font-[anzo5] text-[20vw] top-[200px] left-[120px] mt-5'>I DO</h1>
             <h3 className='absolute font-[anzo4] text-[20px] top-[540px] left-[120px]'>I DESIGN AND DEVELOP</h3>
